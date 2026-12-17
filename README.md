@@ -25,7 +25,7 @@
 
 网页端序列分析工具一次只能处理一条序列。当你手上有 **几百甚至上千条 FASTA 序列** 需要批量计算 GC 含量、分子量并做质控时，逐条复制粘贴既低效又容易出错。BioSyn FASTA Batch Analyzer 把整个流程搬到本地：拖入文件夹 → 一键分析 → 导出汇总报告。
 
-> 网页版单条快速计算请访问 [BioSyn 在线序列分析](https://biosyn-inc.com/tools/fasta-sequence-analyzer) — 本工具是其桌面端批量增强版。
+> 网页版单条快速计算请访问 [BioSyn 在线序列分析](https://biosyn-inc.com/gc-content-calculator/) — 本工具是其桌面端批量增强版。
 
 ## 技术栈
 
@@ -55,7 +55,7 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/your-org/biosyn-fasta-batch-analyzer.git
+git clone https://github.com/anleeylee/biosyn-fasta-batch-analyzer.git
 cd biosyn-fasta-batch-analyzer
 
 # 2. 安装依赖（最小安装：仅 openpyxl）
@@ -154,7 +154,7 @@ biosyn-fasta-batch-analyzer/
 
 由 [BioSyn Inc.](https://biosyn-inc.com/) 开发维护。网页版单条序列快速计算、分子生物学知识库与更多工具请访问：
 
-- [BioSyn 在线 DNA / RNA / Protein 序列分析](https://biosyn-inc.com/tools/fasta-sequence-analyzer)
+- [BioSyn 在线 DNA / RNA / Protein 序列分析](https://biosyn-inc.com/gc-content-calculator/)
 - [BioSyn 工具集首页](https://biosyn-inc.com/)
 
 ## License

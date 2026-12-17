@@ -16,7 +16,7 @@ When you have hundreds or thousands of FASTA sequences to analyze, copying them 
 - Run quality control (PASS / REVIEW / INVALID) on every sequence
 - Export to CSV, multi-sheet XLSX, or a standalone HTML report
 
-> For single-sequence quick calculations online, visit [BioSyn sequence analysis tools](https://biosyn-inc.com/tools/fasta-sequence-analyzer) — this desktop tool is the batch-powered companion.
+> For single-sequence quick calculations online, visit [BioSyn sequence analysis tools](https://biosyn-inc.com/gc-content-calculator/) — this desktop tool is the batch-powered companion.
 
 ## Tech Stack
 
@@ -27,7 +27,7 @@ When you have hundreds or thousands of FASTA sequences to analyze, copying them 
 ## Quick Start
 
 ```bash
-git clone https://github.com/your-org/biosyn-fasta-batch-analyzer.git
+git clone https://github.com/anleeylee/biosyn-fasta-batch-analyzer.git
 cd biosyn-fasta-batch-analyzer
 pip install -r requirements.txt
 
@@ -66,7 +66,7 @@ All processing is local. No sequences are uploaded. No cloud API calls. Your dat
 
 ## About
 
-Built by [BioSyn Inc.](https://biosyn-inc.com/) — explore more [online sequence analysis tools](https://biosyn-inc.com/tools/fasta-sequence-analyzer) and educational resources.
+Built by [BioSyn Inc.](https://biosyn-inc.com/) — explore more [online sequence analysis tools](https://biosyn-inc.com/gc-content-calculator/) and educational resources.
 
 ## License
 
